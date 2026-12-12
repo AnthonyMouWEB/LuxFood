@@ -31,7 +31,7 @@ export default function Login() {
   return (
     <div className="signup-container">
       <form onSubmit={(e) => { e.preventDefault(); handleLogin(); }}>
-        <h2>Login</h2>
+        <h2>Login Form</h2>
         {error && <div className="auth-error">{error}</div>}
         <input type="text" placeholder="Full Name" value={name} onChange={(e) => setName(e.target.value)} />
         <input type="password" placeholder="Password" value={password} onChange={(e) => setPassword(e.target.value)} />
